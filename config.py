@@ -12,20 +12,20 @@ from logging.handlers import RotatingFileHandler
 #Bot token @Botfather
 TG_BOT_TOKEN = os.environ.get("TG_BOT_TOKEN", "")
 #Your API ID from my.telegram.org
-APP_ID = int(os.environ.get("APP_ID", "16229284"))
+APP_ID = int(os.environ.get("APP_ID", "26872474"))
 #Your API Hash from my.telegram.org
-API_HASH = os.environ.get("API_HASH", "ebd1fead3cc15343bea10b5c164165ba")
+API_HASH = os.environ.get("API_HASH", "f8d3a289bf28a13a7159ad0b2ed114e7")
 #Your db channel Id
-CHANNEL_ID = int(os.environ.get("CHANNEL_ID", "-1002121817863"))
+CHANNEL_ID = int(os.environ.get("CHANNEL_ID", "-1001850979293"))
 # NAMA OWNER
-OWNER = os.environ.get("OWNER", "Thala_Dev")
+OWNER = os.environ.get("OWNER", "RBEagle2k")
 #OWNER ID
-OWNER_ID = int(os.environ.get("OWNER_ID", "1103137195"))
+OWNER_ID = int(os.environ.get("OWNER_ID", "5211097531"))
 #Port
 PORT = os.environ.get("PORT", "8080")
 #Database
-DB_URI = os.environ.get("DATABASE_URL", "mongodb+srv://devwilson:MDBots1976@mdbots.iaigyrl.mongodb.net/?retryWrites=true&w=majority")
-DB_NAME = os.environ.get("DATABASE_NAME", "Anime-file")
+DB_URI = os.environ.get("DATABASE_URL", "mongodb+srv://Test:test@cluster0.l3ul5li.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0")
+DB_NAME = os.environ.get("DATABASE_NAME", "Test")
 
 #Time in seconds for message delete, put 0 to never delete
 TIME = int(os.environ.get("TIME", "300"))
@@ -34,8 +34,8 @@ TIME = int(os.environ.get("TIME", "300"))
 #force sub channel id, if you want enable force sub
 FORCE_SUB_CHANNEL1 = int(os.environ.get("FORCE_SUB_CHANNEL1", "-1002268015162"))
 #put 0 to disable
-FORCE_SUB_CHANNEL2 = int(os.environ.get("FORCE_SUB_CHANNEL2", "-1002318932050"))#put 0 to disable
-FORCE_SUB_CHANNEL3 = int(os.environ.get("FORCE_SUB_CHANNEL3", "-1002612466966"))#put 0 to disable
+FORCE_SUB_CHANNEL2 = int(os.environ.get("FORCE_SUB_CHANNEL2", "-1001939186510"))#put 0 to disable
+FORCE_SUB_CHANNEL3 = int(os.environ.get("FORCE_SUB_CHANNEL3", "0"))#put 0 to disable
 FORCE_SUB_CHANNEL4 = int(os.environ.get("FORCE_SUB_CHANNEL4", "0"))#put 0 to disable
 
 TG_BOT_WORKERS = int(os.environ.get("TG_BOT_WORKERS", "4"))
@@ -46,8 +46,8 @@ FORCE_PIC = os.environ.get("FORCE_PIC", "https://telegra.ph/file/e292b12890b8b4b
 # Turn this feature on or off using True or False put value inside  ""
 # TRUE for yes FALSE if no 
 TOKEN = True if os.environ.get('TOKEN', "False") == "True" else False 
-SHORTLINK_URL = os.environ.get("SHORTLINK_URL", "seturl.in")
-SHORTLINK_API = os.environ.get("SHORTLINK_API", "269bd24b7ea6d49e1307b13e759e050923666606")
+SHORTLINK_URL = os.environ.get("SHORTLINK_URL", "shrinkearn)
+SHORTLINK_API = os.environ.get("SHORTLINK_API", "34c74bf5848c4ee1e63952f7b6073cfe74be03a2")
 VERIFY_EXPIRE = int(os.environ.get('VERIFY_EXPIRE', 240)) # Add time in seconds
 IS_VERIFY = os.environ.get("IS_VERIFY", "True")
 TUT_VID = os.environ.get("TUT_VID","https://t.me/Demoshorts")
@@ -61,8 +61,8 @@ ABOUT_TXT = "<b><blockquote>◈ ᴍᴀɪɴ ᴄʜᴀɴɴᴇʟ : <a href=https://t
 
 START_MSG = os.environ.get("START_MESSAGE", "<b><blockquote>{first}\n\n ɪ ᴀᴍ ғɪʟᴇ sᴛᴏʀᴇ ʙᴏᴛ, ɪ ᴄᴀɴ sᴛᴏʀᴇ ᴘʀɪᴠᴀᴛᴇ ғɪʟᴇs ɪɴ sᴘᴇᴄɪғɪᴇᴅ ᴄʜᴀɴɴᴇʟ ᴀɴᴅ ᴏᴛʜᴇʀ ᴜsᴇʀs ᴄᴀɴ ᴀᴄᴄᴇss ɪᴛ ғʀᴏᴍ sᴘᴇᴄɪᴀʟ ʟɪɴᴋ.\n\n🥀 Pᴏᴡᴇʀᴇᴅ Bʏ ➩<a href=https://t.me/Anime_Rips_Tamil> ᴍᴀɪɴ ᴄʜᴀɴɴᴇʟ</a></blockquote></b>")
 try:
-    ADMINS=[1103137195]
-    for x in (os.environ.get("ADMINS", "1103137195").split()):
+    ADMINS=[5211097531]
+    for x in (os.environ.get("ADMINS", "5211097531").split()):
         ADMINS.append(int(x))
 except ValueError:
         raise Exception("Your Admins list does not contain valid integers.")
