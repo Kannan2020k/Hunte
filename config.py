@@ -46,7 +46,7 @@ FORCE_PIC = os.environ.get("FORCE_PIC", "https://telegra.ph/file/e292b12890b8b4b
 # Turn this feature on or off using True or False put value inside  ""
 # TRUE for yes FALSE if no 
 TOKEN = True if os.environ.get('TOKEN', "False") == "True" else False 
-SHORTLINK_URL = os.environ.get("SHORTLINK_URL", "shrinkearn)
+SHORTLINK_URL = os.environ.get("SHORTLINK_URL", "shrinkearn")
 SHORTLINK_API = os.environ.get("SHORTLINK_API", "34c74bf5848c4ee1e63952f7b6073cfe74be03a2")
 VERIFY_EXPIRE = int(os.environ.get('VERIFY_EXPIRE', 240)) # Add time in seconds
 IS_VERIFY = os.environ.get("IS_VERIFY", "True")
